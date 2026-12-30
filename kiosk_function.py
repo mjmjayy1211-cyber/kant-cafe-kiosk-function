@@ -22,7 +22,7 @@ def print_menu(menus):
     print("=== 카페 키오스크 ===")
 
     for menu in menus:
-        print(f"{menu['id']}. {menu['name']} - {menu['price']}원")
+        print(f"{menu["id"]}. {menu["name"]} - {menu["price"]}원")
 
     print("0. 결제하기")
 
