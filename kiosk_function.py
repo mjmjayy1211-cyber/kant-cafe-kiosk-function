@@ -68,7 +68,7 @@ def print_receipt(cart):
 
     for item in cart:
         amount = item["price"] * item["count"]
-        print(f"{item['name']} x {item['count']} = {amount}원")
+        print(f"{item["name"]} x {item["count"]} = {amount}원")
 
     total = calc_total(cart)
     print(f"합계: {total}원")
