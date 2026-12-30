@@ -19,6 +19,8 @@ cart = []
 # TODO 1. print_menu : 메뉴판을 출력한다
 
 def print_menu(menus):
+    print("=== 카페 키오스크 ===")
+
     for menu in menus:
         print(f"{menu['id']}. {menu['name']} - {menu['price']}원")
 
@@ -80,8 +82,6 @@ def print_receipt(cart):
 
 
 # ===== 키오스크 시작 =====
-
-print("=== 카페 키오스크 ===")
 
 print_menu(menus)
 
